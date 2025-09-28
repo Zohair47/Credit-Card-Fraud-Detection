@@ -1,38 +1,24 @@
-# Credit Card Fraud Detection  
+# 🕵️‍♂️ Credit Card Fraud Detection
 
-## 📊 Dataset
-
-- Source: [Kaggle – Credit Card Fraud Detection](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
-- 284,807 transactions
-- 492 fraud cases (0.17% of total)
-- All features (V1–V28) are anonymised via PCA
+A machine learning project that predicts fraudulent credit card transactions using classification techniques on real-world financial data. This project addresses extreme class imbalance and builds a model that prioritises precision and recall for the fraud class.
 
 ---
 
-## 🚀 Workflow Overview
+## 📂 Dataset
 
-### 1. Exploratory Data Analysis (EDA)
-- Class imbalance visualisation
-- Correlation heatmap
-- Distribution of features
+- Source: [Kaggle – Credit Card Fraud Detection](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
+- 284,807 transactions with 492 frauds (0.17% fraud rate)
+- Features are anonymised (V1 to V28) via PCA; includes `Amount` and `Class` (target)
 
-### 2. Preprocessing
-- Dropped `Time` feature
-- Scaled `Amount` feature
-- Train-test split
+---
 
-### 3. Handling Imbalanced Data
-- Applied **SMOTE (Synthetic Minority Over-sampling Technique)**
-- Balanced the dataset before training
+## 🚀 Key Steps
 
-### 4. Model Training
-- Trained a classification model using Scikit-learn
-- Hyperparameter tuning (if applicable)
-
-### 5. Evaluation
-- Classification report (Precision, Recall, F1-Score)
-- Confusion matrix
-- ROC-AUC curve
+- **EDA:** Class distribution, correlation matrix, and data imbalance visualisation
+- **Preprocessing:** Scaling of transaction amount, handling of skewed distributions
+- **Resampling:** SMOTE applied to balance the dataset
+- **Modeling:** Trained a supervised classification model on the resampled dataset
+- **Evaluation:** Assessed performance using classification report, ROC-AUC, and confusion matrix
 
 ---
 
@@ -45,23 +31,33 @@
 | Recall (Fraud)   | 0.92            |
 | Precision (Fraud)| 0.89            |
 
----
-
-## 📈 Visuals
-
-- Class Distribution  
-- Confusion Matrix  
-- ROC Curve  
-- Optional: SHAP or Feature Importance  
+> *Metrics may vary slightly depending on random state, preprocessing and model tuning.*
 
 ---
 
-## 🛠️ Technologies Used
+## 📈 Visualisations
 
-- Python 3.x  
-- Scikit-learn  
-- Pandas, NumPy  
-- Matplotlib, Seaborn  
+- Class imbalance chart  
+- ROC curve  
+- Confusion matrix  
+- Feature importance (if applicable)
+
+---
+
+## 🛠️ Tech Stack
+
+- Python
+- Scikit-learn
+- Pandas, NumPy
+- Matplotlib, Seaborn
 - Imbalanced-learn (SMOTE)
 
 ---
+
+## 🔍 Future Improvements
+
+- Try additional models like XGBoost or Isolation Forest
+- Use SHAP or LIME for model interpretability
+- Build a Streamlit or Flask app for real-time prediction
+
+#MachineLearning #FraudDetection #Python #DataScience #ImbalancedData #CreditCardFraud #FinanceML #GitHubPortfolio
